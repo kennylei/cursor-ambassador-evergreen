@@ -198,6 +198,8 @@ Language toggle appears when `siteConfig.locales.length > 1`.
 
 Homepage order is defined in `app/page.tsx`.
 
+Automated PR: trivial README update to create a branch and open a pull request.
+
 Optional sections are gated in `siteConfig.sections`:
 
 - `matchmaking`: co-working matchmaking card
